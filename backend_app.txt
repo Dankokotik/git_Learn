@@ -1,3 +1,3 @@
-Initial backend structure
+User authentication module
 Login system started
 Password encryption added
