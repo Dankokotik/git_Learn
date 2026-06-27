@@ -1,2 +1,3 @@
 Initial backend structure
 Login system started
+Password encryption added
